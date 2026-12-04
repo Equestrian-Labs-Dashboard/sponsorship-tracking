@@ -1,7 +1,7 @@
 {
   "meta": {
     "status": "verified",
-    "generated_at": "2026-12-03T15:55:21.373Z",
+    "generated_at": "2026-12-04T21:32:43.239Z",
     "shopify_api_version": "2026-10",
     "start_date": "2026-01-01",
     "stores": [
@@ -9,10 +9,10 @@
       "Cavali Club"
     ],
     "rules_version": 1,
-    "orders_scanned": 5544,
-    "excluded_orders": 124,
+    "orders_scanned": 5559,
+    "excluded_orders": 125,
     "qualified_line_items": 47,
-    "review_items": 573,
+    "review_items": 575,
     "cogs_note": "Current Shopify inventory item unit cost captured at synchronization time; not historical invoice-level COGS."
   },
   "sponsorships": [
@@ -1193,6 +1193,22 @@
     }
   ],
   "review_queue": [
+    {
+      "store": "Corro",
+      "order_id": "6590443290682",
+      "order_name": "155303",
+      "created_at": "2026-12-04T10:40:28-05:00",
+      "customer": "",
+      "review_reason": "Candidate signal in discount_codes: gift; no confirmed sponsorship rule matched."
+    },
+    {
+      "store": "Corro",
+      "order_id": "6588657631290",
+      "order_name": "155296",
+      "created_at": "2026-12-03T10:57:41-05:00",
+      "customer": "Gale Gabbard",
+      "review_reason": "Candidate signal in note: gift; no confirmed sponsorship rule matched."
+    },
     {
       "store": "Corro",
       "order_id": "6577602723898",

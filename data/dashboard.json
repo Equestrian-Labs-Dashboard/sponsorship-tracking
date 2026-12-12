@@ -1,7 +1,7 @@
 {
   "meta": {
     "status": "verified",
-    "generated_at": "2026-12-11T06:38:50.144Z",
+    "generated_at": "2026-12-12T06:35:57.784Z",
     "shopify_api_version": "2026-10",
     "start_date": "2026-01-01",
     "stores": [
@@ -9,10 +9,10 @@
       "Cavali Club"
     ],
     "rules_version": 1,
-    "orders_scanned": 5604,
+    "orders_scanned": 5619,
     "excluded_orders": 125,
     "qualified_line_items": 47,
-    "review_items": 578,
+    "review_items": 583,
     "cogs_note": "Current Shopify inventory item unit cost captured at synchronization time; not historical invoice-level COGS."
   },
   "sponsorships": [
@@ -5240,6 +5240,46 @@
       "created_at": "2025-12-31T22:13:29-05:00",
       "customer": "Katrina Forehand",
       "review_reason": "Candidate signal in tags: gift; no confirmed sponsorship rule matched."
+    },
+    {
+      "store": "Cavali Club",
+      "order_id": "19107364536550",
+      "order_name": "CC44110",
+      "created_at": "2026-12-11T16:23:26-05:00",
+      "customer": "Carly Batzel",
+      "review_reason": "Zero-value order without a confirmed sponsorship rule."
+    },
+    {
+      "store": "Cavali Club",
+      "order_id": "19107364569318",
+      "order_name": "CC44109",
+      "created_at": "2026-12-11T16:23:26-05:00",
+      "customer": "Kaitlyn Oneill",
+      "review_reason": "Zero-value order without a confirmed sponsorship rule."
+    },
+    {
+      "store": "Cavali Club",
+      "order_id": "19107364503782",
+      "order_name": "CC44108",
+      "created_at": "2026-12-11T16:23:25-05:00",
+      "customer": "John Youmans",
+      "review_reason": "Zero-value order without a confirmed sponsorship rule."
+    },
+    {
+      "store": "Cavali Club",
+      "order_id": "19107364438246",
+      "order_name": "CC44107",
+      "created_at": "2026-12-11T16:23:25-05:00",
+      "customer": "Erin Souyias",
+      "review_reason": "Zero-value order without a confirmed sponsorship rule."
+    },
+    {
+      "store": "Cavali Club",
+      "order_id": "19107364471014",
+      "order_name": "CC44106",
+      "created_at": "2026-12-11T16:23:25-05:00",
+      "customer": "Mia CalecaMiller",
+      "review_reason": "Zero-value order without a confirmed sponsorship rule."
     },
     {
       "store": "Cavali Club",

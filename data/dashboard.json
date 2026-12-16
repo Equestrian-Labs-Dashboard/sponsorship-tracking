@@ -1,7 +1,7 @@
 {
   "meta": {
     "status": "verified",
-    "generated_at": "2026-12-15T10:51:27.260Z",
+    "generated_at": "2026-12-16T06:33:24.647Z",
     "shopify_api_version": "2026-10",
     "start_date": "2026-01-01",
     "stores": [
@@ -9,7 +9,7 @@
       "Cavali Club"
     ],
     "rules_version": 1,
-    "orders_scanned": 5642,
+    "orders_scanned": 5645,
     "excluded_orders": 126,
     "qualified_line_items": 47,
     "review_items": 585,

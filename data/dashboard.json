@@ -1,7 +1,7 @@
 {
   "meta": {
     "status": "verified",
-    "generated_at": "2026-12-22T19:55:24.400Z",
+    "generated_at": "2026-12-23T19:39:04.448Z",
     "shopify_api_version": "2026-10",
     "start_date": "2026-01-01",
     "stores": [
@@ -9,10 +9,10 @@
       "Cavali Club"
     ],
     "rules_version": 1,
-    "orders_scanned": 5699,
+    "orders_scanned": 5704,
     "excluded_orders": 127,
     "qualified_line_items": 47,
-    "review_items": 593,
+    "review_items": 596,
     "cogs_note": "Current Shopify inventory item unit cost captured at synchronization time; not historical invoice-level COGS."
   },
   "sponsorships": [
@@ -1193,6 +1193,22 @@
     }
   ],
   "review_queue": [
+    {
+      "store": "Corro",
+      "order_id": "6626478063674",
+      "order_name": "155429",
+      "created_at": "2026-12-23T11:04:28-05:00",
+      "customer": "Jessica Rockett",
+      "review_reason": "Candidate signal in tags: gift; no confirmed sponsorship rule matched."
+    },
+    {
+      "store": "Corro",
+      "order_id": "6625783578682",
+      "order_name": "155428",
+      "created_at": "2026-12-22T21:21:53-05:00",
+      "customer": "Tate Gill",
+      "review_reason": "Candidate signal in tags: gift; no confirmed sponsorship rule matched."
+    },
     {
       "store": "Corro",
       "order_id": "6619162542138",
@@ -5296,6 +5312,14 @@
       "created_at": "2025-12-31T22:13:29-05:00",
       "customer": "Katrina Forehand",
       "review_reason": "Candidate signal in tags: gift; no confirmed sponsorship rule matched."
+    },
+    {
+      "store": "Cavali Club",
+      "order_id": "19139366519014",
+      "order_name": "CC44122",
+      "created_at": "2026-12-23T09:23:32-05:00",
+      "customer": "Savannah Goodwin",
+      "review_reason": "Zero-value order without a confirmed sponsorship rule."
     },
     {
       "store": "Cavali Club",
